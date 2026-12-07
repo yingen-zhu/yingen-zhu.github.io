@@ -326,13 +326,6 @@ title: Home
       <div class="news-scroll" tabindex="0" role="region" aria-label="News (scroll to read more)">
       <ul class="news-list">
         <li>[Present] 🤫 ... </li>
-        <li>[Present] 🤫 ... </li>
-        <li>[Present] 🤫 ... </li>
-        <li>[Present] 🤫 ... </li>
-        <li>[Present] 🤫 ... </li>
-        <li>[Present] 🤫 ... </li>
-        <li>[Present] 🤫 ... </li>
-        <li>[Present] 🤫 ... </li>
         <li>[2026.11] 📷 We further improved the Camera-SCG to make it more robust and easier to use (JBHI, IF=7.7) [<a href="https://ieeexplore.ieee.org/document/11790324" target="_blank" rel="noopener">PDF</a>].  </li>
         <li>[2026.10] 🏆 Ubicomp/ISWC Design Exhibition Award, Functional Category, 2026. [<a href="https://yingen-zhu.github.io" target="_blank" rel="noopener">Link</a>].  </li>
         <li>[2026.08] 🩻 One more paper on Cardiac MRI is accepted by JBHI (IF=7.7) [<a href="https://ieeexplore.ieee.org/document/11657657" target="_blank" rel="noopener">PDF</a>].  </li>
@@ -345,9 +338,12 @@ title: Home
     </section>
 
     <section class="content-section" aria-labelledby="projects-title">
-      <h2 class="section-title" id="projects-title">Selected Projects</h2>
+      <h2 class="section-title" id="projects-title">Service</h2>
+      <ul class="service-list">
       <div class="section-content">
-        <p>Explore my projects on the <a href="{{ '/research/' | relative_url }}">Research page</a>.</p>
+        <p>Conference reviewer: ICHEC.</p>
+        <p>Journal reviewer: IEEE JBHI, IEEE IoT-J, IEEE Sensors Journal.<p>
+        </ul>
       </div>
     </section>
 
@@ -359,6 +355,7 @@ title: Home
       </div>
     </section>
     -->
+    
   </div>
 </div>
 
