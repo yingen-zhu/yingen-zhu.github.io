@@ -326,6 +326,13 @@ title: Home
       <div class="news-scroll" tabindex="0" role="region" aria-label="News (scroll to read more)">
       <ul class="news-list">
         <li>[Present] 🤫 ... </li>
+        <li>[Present] 🤫 ... </li>
+        <li>[Present] 🤫 ... </li>
+        <li>[Present] 🤫 ... </li>
+        <li>[Present] 🤫 ... </li>
+        <li>[Present] 🤫 ... </li>
+        <li>[Present] 🤫 ... </li>
+        <li>[Present] 🤫 ... </li>
         <li>[2026.11] 📷 We further improved the Camera-SCG to make it more robust and easier to use (JBHI, IF=7.7) [<a href="https://ieeexplore.ieee.org/document/11790324" target="_blank" rel="noopener">PDF</a>].  </li>
         <li>[2026.10] 🏆 Ubicomp/ISWC Design Exhibition Award, Functional Category, 2026. [<a href="https://yingen-zhu.github.io" target="_blank" rel="noopener">Link</a>].  </li>
         <li>[2026.08] 🩻 One more paper on Cardiac MRI is accepted by JBHI (IF=7.7) [<a href="https://ieeexplore.ieee.org/document/11657657" target="_blank" rel="noopener">PDF</a>].  </li>
