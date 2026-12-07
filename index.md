@@ -343,7 +343,7 @@ title: Home
       <h2 class="section-title" id="service-title">Service</h2>
       <div class="service-scroll" tabindex="0" role="region" aria-label="Service (scroll to read more)">
       <ul class="service-list">
-        <li>[Present] 🤫 ... </li>
+        <li>🤫 ... </li>
         <li>Conference reviewer: ICHEC.</li>
         <li>Journal reviewer: IEEE JBHI, IEEE IoT-J, IEEE Sensors Journal.</li>
       </ul>
