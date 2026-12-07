@@ -337,16 +337,16 @@ title: Home
       </div>
     </section>
 
-    <section class="content-section" aria-labelledby="projects-title">
-      <h2 class="section-title" id="projects-title">Service</h2>
-      <ul class="service-list">
+    <section class="content-section" aria-labelledby="service-title">
+      <h2 class="section-title" id="service-title">Service</h2>
       <div class="section-content">
-        <p>Conference reviewer: ICHEC.</p>
-        <p>Journal reviewer: IEEE JBHI, IEEE IoT-J, IEEE Sensors Journal.<p>
+        <ul class="service-list">
+          <li>Conference reviewer: ICHEC.</li>
+          <li>Journal reviewer: IEEE JBHI, IEEE IoT-J, IEEE Sensors Journal.</li>
         </ul>
       </div>
     </section>
-
+    
     <!-- Copy this section below to add another module. Use a unique heading ID.
     <section class="content-section" aria-labelledby="new-section-title">
       <h2 class="section-title" id="new-section-title">Section Title</h2>
