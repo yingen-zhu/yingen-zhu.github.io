@@ -4,7 +4,7 @@ title: Gallery
 permalink: /gallery/
 ---
 
-# Visual Records 
+# Moments 
 
 <style>
 .gallery-grid {
