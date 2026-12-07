@@ -337,7 +337,18 @@ title: Home
       </div>
     </section>
 
-    <section class="content-section" aria-labelledby="service-title">
+    <section class="content-section service-section" aria-labelledby="service-title">
+      <h2 class="section-title" id="news-title">Service</h2>
+      <div class="service-scroll" tabindex="0" role="region" aria-label="Service (scroll to read more)">
+      <ul class="service-list">
+        <li>[Present] 🤫 ... </li>
+        <li>Conference reviewer: ICHEC.</li>
+        <li>Journal reviewer: IEEE JBHI, IEEE IoT-J, IEEE Sensors Journal.</li>
+      </ul>
+      </div>
+    </section>
+
+    <!-- <section class="content-section" aria-labelledby="service-title">
       <h2 class="section-title" id="service-title">Service</h2>
       <div class="section-content">
         <ul class="service-list">
@@ -346,6 +357,7 @@ title: Home
         </ul>
       </div>
     </section>
+    -->
     
     <!-- Copy this section below to add another module. Use a unique heading ID.
     <section class="content-section" aria-labelledby="new-section-title">
