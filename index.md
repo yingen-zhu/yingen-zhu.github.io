@@ -180,14 +180,17 @@ title: Home
     transform: translateY(-2px);
     color: #0a3d91;
   }
-  .news-section {
+  .profile-main {
+    min-width: 0;
+  }
+  .content-section {
     background: transparent;
     border-radius: 0;
     padding: 0;
     box-shadow: none;
     margin-top: 24px;
   }
-  .news-title {
+  .section-title {
     margin: 0 0 16px;
     font-size: 1.1rem;
     font-weight: 700;
@@ -201,6 +204,34 @@ title: Home
   .news-list li + li {
     margin-top: 4px;
   }
+  .news-scroll {
+    max-height: var(--news-max-height, 320px);
+    overflow-y: auto;
+    scrollbar-gutter: stable;
+    scrollbar-width: thin;
+    scrollbar-color: #999 #eee;
+    padding-right: 12px;
+  }
+  .news-scroll::-webkit-scrollbar {
+    width: 8px;
+  }
+  .news-scroll::-webkit-scrollbar-track {
+    background: #eee;
+  }
+  .news-scroll::-webkit-scrollbar-thumb {
+    background: #999;
+    border-radius: 4px;
+  }
+  .news-scroll:focus-visible {
+    outline: 2px solid #2c7dff;
+    outline-offset: 3px;
+  }
+  .section-content {
+    color: #444;
+    line-height: 1.6;
+  }
+  .section-content > :first-child { margin-top: 0; }
+  .section-content > :last-child { margin-bottom: 0; }
   /* QR Code 样式 */
   .qr-code-container {
     display: block;
@@ -290,8 +321,9 @@ title: Home
       <li>Physical AI</li>
       <li>Human-computer interaction</li>
     </ul>
-      <section class="news-section" aria-labelledby="news-title">
-      <h2 class="news-title" id="news-title">News</h2>
+    <section class="content-section news-section" aria-labelledby="news-title">
+      <h2 class="section-title" id="news-title">News</h2>
+      <div class="news-scroll" tabindex="0" role="region" aria-label="News (scroll to read more)">
       <ul class="news-list">
         <li>[Present] 🤫 ... </li>
         <li>[2026.11] 📷 We further improved the Camera-SCG to make it more robust and easier to use (JBHI, IF=7.7) [<a href="https://ieeexplore.ieee.org/document/11790324" target="_blank" rel="noopener">PDF</a>].  </li>
@@ -302,6 +334,56 @@ title: Home
         <li>[2026.06] 🎇 One paper on Cardiac MRI is accepted by TBME (IF=4.4), the last project I fully involved in during my master's program [<a href="https://ieeexplore.ieee.org/document/11551360" target="_blank" rel="noopener">PDF</a>]. </li>
         <li>[2025.08] 🕵️ I started my PhD journey!</li>
       </ul>
+      </div>
     </section>
+
+    <section class="content-section" aria-labelledby="projects-title">
+      <h2 class="section-title" id="projects-title">Selected Projects</h2>
+      <div class="section-content">
+        <p>Explore my projects on the <a href="{{ '/research/' | relative_url }}">Research page</a>.</p>
+      </div>
+    </section>
+
+    <!-- Copy this section below to add another module. Use a unique heading ID.
+    <section class="content-section" aria-labelledby="new-section-title">
+      <h2 class="section-title" id="new-section-title">Section Title</h2>
+      <div class="section-content">
+        <p>Add your content here.</p>
+      </div>
+    </section>
+    -->
   </div>
 </div>
+
+<script>
+  (() => {
+    const main = document.querySelector('.profile-main');
+    const sidebar = document.querySelector('.profile-sidebar');
+    const qr = document.querySelector('.qr-code-container');
+    const news = document.querySelector('.news-scroll');
+    const desktop = window.matchMedia('(min-width: 901px)');
+    if (!main || !sidebar || !qr || !news) return;
+
+    function resizeNews() {
+      if (!desktop.matches) {
+        news.style.removeProperty('--news-max-height');
+        return;
+      }
+      // Use the QR's position within the sidebar so sticky scrolling has no effect.
+      const qrOffset = qr.getBoundingClientRect().top - sidebar.getBoundingClientRect().top;
+      const newsOffset = news.getBoundingClientRect().top - main.getBoundingClientRect().top;
+      const available = Math.max(0, Math.floor(qrOffset - newsOffset));
+      news.style.setProperty('--news-max-height', Math.min(320, available) + 'px');
+    }
+
+    resizeNews();
+    window.addEventListener('resize', resizeNews);
+    window.addEventListener('load', resizeNews);
+    if ('ResizeObserver' in window) {
+      const observer = new ResizeObserver(resizeNews);
+      observer.observe(sidebar);
+      observer.observe(main);
+    }
+    if (document.fonts) document.fonts.ready.then(resizeNews);
+  })();
+</script>
