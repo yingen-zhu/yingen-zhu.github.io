@@ -195,13 +195,15 @@ title: Home
     font-size: 1.1rem;
     font-weight: 700;
   }
-  .news-list {
+  .news-list,
+  .service-list {
     margin: 0;
     padding-left: 20px;
     color: #444;
     line-height: 1.35;
   }
-  .news-list li + li {
+  .news-list li + li,
+  .service-list li + li {
     margin-top: 4px;
   }
   .news-scroll {
@@ -338,7 +340,7 @@ title: Home
     </section>
 
     <section class="content-section service-section" aria-labelledby="service-title">
-      <h2 class="section-title" id="news-title">Service</h2>
+      <h2 class="section-title" id="service-title">Service</h2>
       <div class="service-scroll" tabindex="0" role="region" aria-label="Service (scroll to read more)">
       <ul class="service-list">
         <li>[Present] 🤫 ... </li>
